@@ -45,7 +45,7 @@ app.use(cors())
 app.use(secure)
 
 app.use(session({
-  secret: 'secret',  
+  secret: SESSION_SECRET,
   resave: true,
   saveUninitialized: true,
   cookie: { maxAge: 86400000 },

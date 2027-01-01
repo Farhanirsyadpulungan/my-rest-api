@@ -64,6 +64,19 @@
 </p>
 
 
+## ```CONFIGURATION```
+
+Atur lewat variabel lingkungan, jangan tulis nilai asli di `settings.js`.
+
+| Variabel | Keterangan |
+|---|---|
+| `MONGO_DB_URI` | Wajib. URI koneksi MongoDB |
+| `SESSION_SECRET` | Rahasia sesi login. Acak tiap server dimulai jika kosong |
+| `ACTIVATION_TOKEN_SECRET` | Rahasia token verifikasi email. Acak tiap server dimulai jika kosong |
+| `EMAIL_USER` | Alamat Gmail pengirim email verifikasi |
+| `EMAIL_PASSWORD` | App password Gmail |
+| `PORT` | Port server, bawaan 8080 |
+
 ## ```Coffee ☕```
 
 - [`SAWERIA`](https://saweria.co/zeeoneofc)
